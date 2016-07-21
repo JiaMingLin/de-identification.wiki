@@ -2,6 +2,7 @@
 Now the Docker container is available.
 ## Setup from Docker and Terminal.
 Launch with the command line
+
 `docker run robinlin/de-identification -itd -p <USER_PORT>:8080 -v <USER_DATA_DIR>:/opt/de-identification/static/test/ -v <LOG_DIR>:/opt/de-identification/log/ /bin/bash`
 
 where
